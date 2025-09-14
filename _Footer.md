@@ -4,7 +4,7 @@
 
 **Socials**
 
-🐦 [[Twitter](https://x.com/tworld_mind)](https://x.com/tworld_mind)
+🐦 [[Twitter](https://x.com/tworld_mind)]
 
 💼 [[LinkedIn](https://www.linkedin.com/in/takashi-w-36278538)](https://www.linkedin.com/in/takashi-w-36278538)
 
