@@ -1,6 +1,5 @@
 
 [The Daily Exceptions Journal For Tech Professionals](https://www.notion.so/The-Daily-Exceptions-Journal-For-Tech-Professionals-2684e8af806b808e9563d7ec5b5a23cf?source=copy_link)
-[text](url)
 
 Welcome to the Takashi-Watanabe wiki!
 
