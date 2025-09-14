@@ -1,3 +1,7 @@
+
+[text](https://www.notion.so/The-Daily-Exceptions-Journal-For-Tech-Professionals-2684e8af806b808e9563d7ec5b5a23cf?source=copy_link)
+[text](url)
+
 Welcome to the Takashi-Watanabe wiki!
 
 With over 20 years of experience in project management within the technology industry, I’ve successfully led the development and launch of mobile applications and digital products. My background includes managing complex projects, coordinating cross-functional teams, and driving innovation in fast-paced environments.
