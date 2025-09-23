@@ -1,5 +1,7 @@
 Welcome to the Takashi-Watanabe wiki!
 
+This is an index of my blog posts and other notes.
+
 With over 20 years of experience in project management within the technology industry, I’ve successfully led the development and launch of mobile applications and digital products. My background includes managing complex projects, coordinating cross-functional teams, and driving innovation in fast-paced environments.
 
 In the last few years, I have deepened my expertise in emerging technologies like generative artificial intelligence, while also expanding my knowledge of business strategy, international relations, and political economy. This unique blend allows me to connect technical know-how with global market insights.
