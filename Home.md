@@ -3,6 +3,7 @@ Welcome to the Takashi-Watanabe wiki!
 This is an index of my blog posts and other notes.
 
 Main resources:
+Now
 
 With over 20 years of experience in project management within the technology industry, I’ve successfully led the development and launch of mobile applications and digital products. My background includes managing complex projects, coordinating cross-functional teams, and driving innovation in fast-paced environments.
 
